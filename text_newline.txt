@@ -1,0 +1,7 @@
+Disk Usage Size (in blocks): The first number is the size of the file in kilobytes (KB) or blocks (often 1KB blocks, but it depends on the system's default block size, usually 1024 bytes). For a small file like a.txt, a value of 4 is common, as most file systems allocate a minimum of one 4KB block of disk space even for very small files.
+
+Date: The date the file was last modified (or the last access/status change, depending on other options).
+
+Time: The time the file was last modified.
+
+File Name: The name of the file itself, a.txt.
