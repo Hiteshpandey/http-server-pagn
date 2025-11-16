@@ -1,0 +1,31 @@
+- if we assign a sliced slice to a existing slice, it's length and capacity will change
+slice :=make(slice[],8)
+slice = slice[0:5]
+length/capacity of slice = 5 now
+
+- go routines can be run in backgroud without needing await, it's okay if it's parent function exits, it just depends on the main() function as it anchor to exist
+
+- we don't need to worry about go routines being in stack while locally creating and returning prematurely, since once created, the exist throug out the exectuion, no matter the scope of it.
+
+- unbuffered channel will block the sender receiver based on value in array or not, while the buffer channel is async based on the length filled or not
+- Always close the channel after data push is completed to prevent the reciver loop waiting endlessly and causing a receiver deadlock
+
+- sender deadlock will happen when there's no receiver popping from the channel 
+
+HTTP:
+- The http request body is typlically like this
+1. starting line - GET /animelist
+2. Filed list = (Headers) - Content-Type: application/json
+3. Body
+
+To  separate request body from the actual headers theres a empty space/new line after headers
+this makes initation of staring of body
+if no body, thre will be new line and nothing below it
+---
+TCP connection has be accepted
+POST /abcdnefgh HTTP/1.1
+Host: localhost:42069
+User-Agent: curl/7.68.0
+Accept: */*
+Content-Type:application/json
+Content-Length: 17
